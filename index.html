@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ratchatorn - Web Designer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #800020, #a83248);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: #fdf6f0;
+      width: 90%;
+      max-width: 1100px;
+      border-radius: 15px;
+      overflow: hidden;
+      padding: 20px 40px;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+
+    nav .logo {
+      font-weight: bold;
+      font-size: 20px;
+      color:#800020;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav ul li a.active {
+      border-bottom: 2px solid #a83248;
+      padding-bottom: 5px;
+      color: #a83248;
+    }
+
+    .content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .text {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .text h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .text h1 span {
+      color: #800020;
+    }
+
+    .text p {
+      font-size: 22px;
+      color: #333;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: #800020;
+      color: #fdf6f0;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #800020;
+    }
+
+    .social {
+      margin-top: 20px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .social a img {
+      width: 30px;
+      height: 30px;
+    }
+
+    .image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      min-width: 280px;
+    }
+
+    .image img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #fdf6f0;
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    footer a img {
+      width: 35px;
+      height: 35px;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="logo">Ratchatorn</div>
+      <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="content">
+      <div class="text">
+        <h1>Hi, everyone</h1>
+        <h1>I'm <span>Ratchatorn Vongjang</span></h1>
+        <p>Web Designer</p>
+        <a href="contact.html" class="btn">Contact</a>
+      </div>
+
+      <div class="image">
+        <img src="pp.jpg" alt="Ratchatorn Profile">
+      </div>
+    </div>
+
+ 
+    <footer>
+      <div class="social">
+        <a href="Ratchatornvongjang@gmail.com"><img src="gmail.png" alt="Email"></a>
+        <a href="Tawan Vongjang"><img src="facebook.png" alt="Facebook"></a>
+        <a href="sunx.sc"><img src="instagram.png" alt="Instagram"></a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
